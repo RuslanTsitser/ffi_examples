@@ -1,0 +1,4 @@
+output: "lib/ffi_rust_bindings.dart"
+headers:
+  entry-points:
+    - "ffi_rust/android_image_ffi.h"

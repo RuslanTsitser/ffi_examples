@@ -1,0 +1,38 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1.flutter_ffi_app",
+      "cwd": "1.flutter_ffi_app",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "2.flutter_ffi_plugin",
+      "cwd": "2.flutter_ffi_plugin/example",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "3.flutter_ffi_plugin_compiled",
+      "cwd": "3.flutter_ffi_plugin_compiled/example",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "4.flutter_ffi_plugin_compiled_go",
+      "cwd": "4.flutter_ffi_plugin_compiled_go/example",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "5.flutter_ffi_plugin_compiled_rust",
+      "cwd": "5.flutter_ffi_plugin_compiled_rust/example",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}

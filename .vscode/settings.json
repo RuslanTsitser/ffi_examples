@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "vector": "cpp",
+    "cmath": "cpp"
+  },
+  "cmake.sourceDirectory": "/Users/ruslantsitser/dev/projects/otus/lessons/ffi_examples/05.flutter_ffi_plugin_compiled_rust/src"
+}
